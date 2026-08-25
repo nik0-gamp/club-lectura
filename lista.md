@@ -6,3 +6,11 @@
 
 3. Ficciones - Jorge Luis Borges
 
+1\. Cien años de soledad — Gabriel García Márquez ★★★★★
+
+\. Rayuela — Julio Cortázar(el libro se encuentra disponible en biblioteca)
+
+3\. Ficciones — Jorge Luis Borges
+
+nota de Jowy: Este es mi aporte al trabajo
+
